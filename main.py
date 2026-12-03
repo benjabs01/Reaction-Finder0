@@ -192,7 +192,12 @@ def search(state: State) -> Page:
         state,
         [
             Header("Find a Reaction"),
-
+            "First, select the type of reaction you would like to search for./n
+            Next enter the product you would like to produce by writing its chemical fomula,/n
+            ex. Carbon Monoxide = CO/n
+            Finally, enter the amount you would like to produce, as well as where you want an equation/n
+            optimized for matter efficiency or energy efficiency."
+            
             "Reaction Type:",
             SelectBox(
                 "reaction_type",
@@ -206,7 +211,7 @@ def search(state: State) -> Page:
                 state.target_product,
             ),
 
-            "Target Amount:",
+            "Target Amount (g):",
             TextBox(
                 "target_amount",
                 state.target_amount,
